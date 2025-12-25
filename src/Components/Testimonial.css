@@ -1,0 +1,130 @@
+.testimonial-section {
+  background: #ffffff;
+  background-image: radial-gradient(#e6e6e6 1px, transparent 1px);
+  background-size: 20px 20px; /* 👈 bas itna hi */
+  padding: 120px 80px;
+}
+
+.testimonial-title {
+  text-align: center;
+  font-size: 2.6rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: black;
+}
+
+.testimonial-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 80px;
+}
+
+/* WRAPPER FOR FADE */
+.testimonial-wrapper {
+  position: relative;
+}
+
+/* GRID */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+/* 🔥 COLUMN OFFSETS */
+.testimonial-grid > .testimonial-card:nth-child(3n + 1),
+.testimonial-grid > .testimonial-card:nth-child(3n + 3) {
+  margin-top: 60px; /* 1st & 3rd column */
+}
+
+.testimonial-grid > .testimonial-card:nth-child(3n + 2) {
+  margin-top: 0px; /* middle column */
+}
+
+/* CARD */
+.testimonial-card {
+  background: #fff;
+  border: 1px solid #eaeaea;
+  border-radius: 14px;
+  padding:  10px 20px;
+}
+  
+
+/* TEXT */
+.company {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: black;
+}
+
+.text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* USER */
+.user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #ddd;
+}
+
+.name {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: black;
+  margin-bottom: -10px;
+}
+
+.role {
+  font-size: 0.75rem;
+  color: #888;
+  
+}
+
+/* 🔥 BOTTOM FADE / BLUR OVERLAY */
+.fade-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 160px;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.6) 60%,
+    rgba(255, 255, 255, 1) 100%
+  );
+
+  pointer-events: none;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .testimonial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonial-grid > .testimonial-card {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+}

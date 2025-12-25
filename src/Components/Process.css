@@ -1,0 +1,87 @@
+.process-section {
+  padding: 140px 8% 200px; /* Bottom padding for smooth scroll end */
+  background-color: #fff;
+}
+
+/* Flex container - row direction */
+.process-container {
+  display: flex;
+  gap: 100px;
+  align-items: start; /* YE CRITICAL HAI - left ko stretch hone se rokta hai */
+}
+
+/* LEFT - Sticky title */
+.process-left {
+  flex: 0 0 auto;           /* No grow/shrink, fixed width by content */
+  position: sticky;
+  top: 140px;               /* Apne fixed header ke according adjust kar */
+  align-self: start;        /* Double safety for no stretch */
+}
+
+.process-left h2 {
+  font-size: 42px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  color: #000;
+}
+
+/* RIGHT - Scrollable content with borders */
+.process-right {
+  flex: 1;                  /* Takes remaining space */
+  border-left: 1px solid #e5e5e5;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 60px 0 60px 48px;
+}
+
+/* No extra margin after last step */
+.process-step:not(:last-child) {
+  margin-bottom: 100px;
+}
+
+.process-step span {
+  font-size: 14px;
+  color: #999;
+}
+
+.process-step h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 8px 0;
+  color: #000;
+}
+
+.process-step p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #555;
+  max-width: 420px;
+}
+
+/* MOBILE - Stack vertically */
+@media (max-width: 900px) {
+  .process-container {
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .process-left {
+    position: static; /* Mobile pe sticky off */
+    top: auto;
+  }
+
+  .process-left h2 {
+    font-size: 36px;
+  }
+
+  .process-right {
+    border: none;
+    border-top: 1px solid #e5e5e5;
+    padding: 60px 0 0 0;
+  }
+
+  .process-step:not(:last-child) {
+    margin-bottom: 80px;
+  }
+}

@@ -1,0 +1,201 @@
+/* ================= CONTACT SECTION ================= */
+.bg-contact{
+    background-color: white;
+}
+.contact {
+  min-height: 90vh;
+  padding: 100px 29px;
+    margin-left: 20px;
+    margin-right: 20px;
+  background: linear-gradient(
+    180deg,
+    #1f2b26,
+    #1b2521
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+    border-radius: 40px;
+  font-family: system-ui, sans-serif;
+}
+
+.contact-wrapper {
+  padding: 0 20PX;
+  max-width: 1200px;
+  width: 100%;
+  
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+
+/* ================= LEFT ================= */
+
+.contact-left h1 {
+  font-size: 48px;
+  line-height: 1.15;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.contact-left h1 span {
+  color: #d4e5dd;
+}
+
+.contact-subtext {
+  font-size: 15px;
+  color: #c7d1cc;
+  max-width: 420px;
+  margin-bottom: 40px;
+}
+
+/* call card */
+.contact-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 28px;
+  max-width: 420px;
+  color: #ffffff;
+  max-height: 295px;
+}
+
+.contact-card h4 {
+  font-weight: 600;
+  margin-bottom: 8px; 
+  font-size: 20px;
+  margin-top: 10px;
+  
+}
+
+.contact-card h4 span {
+  font-weight: 600;
+}
+
+.contact-card p {
+  font-size: 14px;
+  color: #cbd6d1;
+  margin-bottom: 16px;
+}
+
+.call-btn {
+  background: #2f4f3f;
+  color: #ffffff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 20px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.call-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.15);
+  margin-top: 6px;
+}
+
+.email-label {
+  font-size: 20px;            /* font size increased */
+  color: #aab6b1;
+}
+
+.email-label span {
+  font-weight: 600; 
+  color: white;          /* sirf span bold */
+}
+
+.email {
+  font-size: 14px;
+  color: #ffffff;
+}
+
+/* ================= RIGHT FORM ================= */
+
+.contact-form {
+  background: #ffffff;
+  border-radius: 26px;
+  padding: 40px;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-form label {
+  font-size: 13px;
+  color: #0f3207;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #3f3c3cc0;
+  font-size: 14px;
+  outline: none;
+  font-family: inherit;
+  background-color: transparent;
+  color: #555555;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.submit-btn {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 999px;
+  border: none;
+  background: #2f4f3f;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.contact-form select {
+  appearance: none; /* default arrow  na rahe */
+}
+
+
+.schedule-title {
+  font-size: 30px;            /* font size increased */
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.schedule-title span {
+  color: #b8c2bd;             /* light grey */
+  font-weight: 700;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .contact-left h1 {
+    font-size: 38px;
+  }
+}
