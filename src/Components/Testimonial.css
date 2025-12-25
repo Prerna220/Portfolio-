@@ -112,19 +112,77 @@
 }
 
 
-/* RESPONSIVE */
+/* ================= RESPONSIVE ================= */
+
+/* -------- Large Tablets -------- */
 @media (max-width: 1000px) {
+  .testimonial-section {
+    padding: 100px 40px;
+  }
+
   .testimonial-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  /* remove stagger on tablet */
   .testimonial-grid > .testimonial-card {
     margin-top: 0;
   }
 }
 
+/* -------- Mobile -------- */
 @media (max-width: 600px) {
+  .testimonial-section {
+    padding: 80px 20px;
+  }
+
+  .testimonial-title {
+    font-size: 2rem;
+  }
+
+  .testimonial-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 50px;
+  }
+
   .testimonial-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .testimonial-card {
+    padding: 16px 18px;
+  }
+
+  .company {
+    font-size: 0.9rem;
+  }
+
+  .text {
+    font-size: 0.9rem;
+  }
+
+  .name {
+    font-size: 0.85rem;
+  }
+
+  .role {
+    font-size: 0.75rem;
+  }
+
+  /* soften fade on mobile */
+  .fade-overlay {
+    height: 120px;
+  }
+}
+
+/* -------- Small Phones -------- */
+@media (max-width: 400px) {
+  .testimonial-title {
+    font-size: 1.7rem;
+  }
+
+  .testimonial-subtitle {
+    font-size: 0.9rem;
   }
 }

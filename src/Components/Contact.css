@@ -189,7 +189,14 @@
 
 /* ================= RESPONSIVE ================= */
 
+/* ================= RESPONSIVE ================= */
+
+/* -------- Tablet -------- */
 @media (max-width: 900px) {
+  .contact {
+    padding: 80px 24px;
+  }
+
   .contact-wrapper {
     grid-template-columns: 1fr;
     gap: 60px;
@@ -197,5 +204,86 @@
 
   .contact-left h1 {
     font-size: 38px;
+  }
+
+  .contact-card {
+    max-width: 100%;
+  }
+
+  .contact-form {
+    padding: 32px;
+  }
+}
+
+/* -------- Mobile -------- */
+@media (max-width: 600px) {
+  .contact {
+    padding: 60px 18px;
+    border-radius: 28px;
+  }
+
+  .contact-wrapper {
+    gap: 40px;
+  }
+
+  .contact-left h1 {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .contact-subtext {
+    font-size: 14px;
+    max-width: 100%;
+  }
+
+  .contact-card {
+    padding: 22px;
+    max-height: none;
+  }
+
+  .schedule-title {
+    font-size: 22px;
+  }
+
+  .email-label {
+    font-size: 16px;
+  }
+
+  .call-btn {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+
+  .contact-form {
+    padding: 26px 22px;
+  }
+
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    font-size: 13px;
+    padding: 11px 12px;
+  }
+
+  .submit-btn {
+    padding: 13px;
+    font-size: 13px;
+  }
+}
+
+/* -------- Small Phones -------- */
+@media (max-width: 400px) {
+  .contact-left h1 {
+    font-size: 26px;
+  }
+
+  .call-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .contact {
+    margin-left: 12px;
+    margin-right: 12px;
   }
 }
