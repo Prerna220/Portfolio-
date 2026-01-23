@@ -2,10 +2,10 @@ import "./Work.css";
 
 const projects = [
   {
-    title: "Portfolio Website",
-    desc: "A modern React-based portfolio showcasing selected work with clean UI and smooth interactions.",
+    title: "MacOS-Inspired Web Desktop",
+    desc: "A React-based web application that recreates a macOS-style desktop experience in the browser, featuring draggable and resizable windows, a dock-style launcher, and multiple interactive apps including GitHub projects, notes, resume viewer, Spotify, and a custom Terminal.",
     img: "../../public/expense .png",
-    link: "#",
+    link: "https://mac-livid.vercel.app/",
   },
   {
     title: "SpendiFy",
