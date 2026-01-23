@@ -4,19 +4,19 @@ const projects = [
   {
     title: "MacOS-Inspired Web Desktop",
     desc: "A React-based web application that recreates a macOS-style desktop experience in the browser, featuring draggable and resizable windows, a dock-style launcher, and multiple interactive apps including GitHub projects, notes, resume viewer, Spotify, and a custom Terminal.",
-    img: "../../public/expense.png",
+    img: "/expense.png",
     link: "https://mac-livid.vercel.app/",
   },
   {
     title: "SpendiFy",
     desc: "An expense tracking web app focused on clarity, goals, and meaningful financial insights.",
-    img: "../../public/spendify.png",
+    img: "/spendify.png",
     link: "#",
   },
   {
     title: "Telegram Task Bot",
     desc: "A smart Telegram bot that converts natural language messages into structured tasks.",
-    img: "../../public/hehwefiwoe.png",
+    img: "/hehwefiwoe.png",
     link: "#",
   },
 ];
