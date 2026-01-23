@@ -32,7 +32,7 @@ const Hero = () => {
   }, [text, isDeleting, roleIndex]);
 
   return (
-    <section className="hero">
+    <section id="hero" className="hero">
       <div className="hero-overlay"></div>
 
       <div className="hero-content">

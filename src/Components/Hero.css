@@ -116,7 +116,13 @@ html, body {
   border-radius: 999px;
   border: 1px solid #ccc;
   cursor: pointer;
-  color: #111;
+  color: #111; 
+}
+
+.btn-secondary:hover {
+  text-decoration: none; /* 🔥 underline bhi nahi aayega */
+  color: black;
+  
 }
 
 /* note + trust */
@@ -232,8 +238,6 @@ html, body {
   font-weight: 450;
   color: #433f3ff1;
   gap: 9px;
-
-
 }
 
 

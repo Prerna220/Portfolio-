@@ -2,11 +2,11 @@ import "./Testimonial.css";
 
 const testimonials = [
   {
-    company: "Powersurge",
+    company: "NovaTech Solutions",
     text:
       "Untitled has been a lifesaver for our team — everything we need is right at our fingertips, and it helps us jump right into new design projects.",
     name: "Nikolas Gibbons",
-    role: "Product Designer, Powersurge",
+    role: "Product Manager",
     avatar: "https://i.pravatar.cc/80?img=12"
   },
   {

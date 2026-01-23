@@ -4,10 +4,11 @@
   background-image: radial-gradient(#e6e6e6 1px, transparent 1px);
   background-size: 20px 20px; /* 👈 bas itna hi */
   font-family: system-ui, sans-serif;
+  width: 100%;
 }
 
 .work-header {
-  max-width: 600px;
+  max-width: 100%;
   margin-bottom: 60px;
 }
 
@@ -23,10 +24,12 @@
 }
 
 .work-header p {
+  max-width: 1190px;
   font-size: 16px;
   color: #5f6f68;
   display: block;
-  max-width: 700px;
+  line-height: 1.6;
+  
 }
 
 .work-grid {

@@ -12,13 +12,13 @@ import Process from "./Components/Process";
 import Work from "./Components/Work";
 import Testimonials from "./Components/Testimonial";
 import Footer from "./Components/Footer";
-// import Nav from "./Components/Nav";
+import Nav from "./Components/Nav";
 
 /* HOME PAGE (all sections) */
 const Home = () => {
   return (
     <>
-   {/* <Nav /> */}
+   <Nav />
       <Hero />
       <About />
       <Skills />
@@ -45,10 +45,8 @@ function App() {
       <Routes>
         {/* HOME */}
         <Route path="/" element={<Home />} />
-
         {/* WORK PAGE */}
         <Route path="/work" element={<Work />} />
-
           <Route path="/contact" element={<Contact />} />
 
       </Routes>

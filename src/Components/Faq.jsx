@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import "./Faq.css";
-
+import Profile from '../assets/profile.jpeg';
 const faqs = [
   {
     question: "What kind of projects do you work on?",
@@ -59,7 +59,7 @@ const Faq = () => {
 
           <div className="faq-helper">
             <img
-              src="../../public/profile.jpeg"
+              src={Profile}
               alt="profile"
               className="faq-avatar"
             />

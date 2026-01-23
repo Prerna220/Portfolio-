@@ -3,6 +3,7 @@
   background-image: radial-gradient(#e6e6e6 1px, transparent 1px);
   background-size: 20px 20px; /* 👈 bas itna hi */
   padding: 120px 80px;
+  margin-top: -190px;
 }
 
 .testimonial-title {

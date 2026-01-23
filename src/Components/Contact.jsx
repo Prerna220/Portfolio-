@@ -1,6 +1,6 @@
 import React from "react";
 import "./Contact.css";
-
+import Profile from "../assets/profile.jpeg";
 const Contact = () => {
   return (
     <div className="bg-contact">
@@ -29,7 +29,7 @@ const Contact = () => {
 
               <button className="call-btn">
                 <img
-                  src="../../public/profile.jpeg"  
+                  src={Profile} 
                   alt="profile"
                   className="call-avatar"
                 />
